@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Réfectoire digital : la cantine d'entreprise sans cantine | Les Restaurants Jules</title>
+<meta name="description" content="Vos salariés commandent leur déjeuner en ligne, Jules livre toute l'équipe en une seule tournée.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#f5efe3">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="mock-banner" role="note">Maquette de proposition, non contractuelle, non officielle</div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Les Restaurants Jules, accueil"><b>Jules</b><span>Bistrots depuis 1996</span></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Navigation principale"><a href="restaurants.html">Restaurants</a><a href="entreprises.html" aria-current=page>Entreprises</a><a href="mariages.html">Mariages &amp; réceptions</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a>
+      <a class="btn" href="commander.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2"/></svg> Commander <span class="cart-count" aria-label="articles dans le panier">0</span></a>
+    </nav>
+  </div>
+</header>
+<nav class="wrap crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / <a href="entreprises.html">Entreprises</a> / Réfectoire digital</nav>
+<main id="main">
+
+<section class="page-hero"><div class="wrap split">
+  <div>
+    <h1>Le réfectoire digital</h1>
+    <p class="lead">Une cantine sans cuisine ni contrat de restauration collective : chaque salarié choisit son repas en ligne, on livre toute l'équipe en une fois.</p>
+    <p><a class="btn" href="#devis">Équiper mon entreprise</a></p>
+  </div>
+  <div class="photo d2" role="img" aria-label="Emplacement photo : plateaux repas posés sur une table de réunion" data-label="Photo : plateaux repas posés sur une table de réunion"></div>
+</div></section>
+<section class="band"><div class="wrap split">
+  <div>
+    <h2>Pour vos salariés</h2>
+    <ol class="steps">
+      <li><div><strong>Ils commandent sur leur téléphone</strong><br><span class="muted">Le menu de la semaine, avant l'heure limite convenue.</span></div></li>
+      <li><div><strong>Ils paient comme ils veulent</strong><br><span class="muted">Carte ou titres-restaurant <span class="tbc">à confirmer</span>.</span></div></li>
+      <li><div><strong>Ils déjeunent sur place</strong><br><span class="muted">Livraison groupée à l'heure convenue.</span></div></li>
+    </ol>
+  </div>
+  <div>
+    <h2>Pour l'entreprise</h2>
+    <ul class="ticks">
+      <li>Aucun investissement en cuisine</li>
+      <li>Une seule livraison par jour</li>
+      <li>Participation employeur possible</li>
+      <li>Un interlocuteur unique chez Jules</li>
+    </ul>
+    <p class="form-note">Fonctionnement décrit d'après le nom du service, à valider avec l'équipe Jules.</p>
+  </div>
+</div></section>
+<section id="devis"><div class="wrap split">
+  <div><h2>Parlons de votre équipe</h2><p class="lead">Combien de salariés, quels jours, quel lieu : on vous propose une mise en place.</p></div>
+  <div><form class="form" data-mock="ok-refec" novalidate>
+  <fieldset><legend>Votre besoin</legend><div class="choices"><label><input type="radio" name="type-ok-refec" value="Plateaux repas"> Plateaux repas</label><label><input type="radio" name="type-ok-refec" value="Buffet"> Buffet</label><label><input type="radio" name="type-ok-refec" value="Cocktail"> Cocktail</label><label><input type="radio" name="type-ok-refec" value="Réfectoire digital" checked> Réfectoire digital</label></div></fieldset>
+  <div class="two">
+    <div class="field"><label for="ok-refec-n">Nombre de personnes</label><input id="ok-refec-n" type="number" min="1" placeholder="12" required data-err="Indiquez une estimation."></div>
+    <div class="field"><label for="ok-refec-d">Date</label><input id="ok-refec-d" type="date" required data-err="Choisissez une date, même approximative."></div>
+  </div>
+  <div class="two">
+    <div class="field"><label for="ok-refec-s">Entreprise</label><input id="ok-refec-s" autocomplete="organization" required data-err="Indiquez le nom de l'entreprise."></div>
+    <div class="field"><label for="ok-refec-v">Ville de livraison</label><input id="ok-refec-v" placeholder="Villefontaine" required data-err="Indiquez la ville de livraison."></div>
+  </div>
+  <div class="two">
+    <div class="field"><label for="ok-refec-e">E-mail</label><input id="ok-refec-e" type="email" autocomplete="email" required data-err="Indiquez un e-mail valide, par exemple nom@entreprise.fr."></div>
+    <div class="field"><label for="ok-refec-t">Téléphone</label><input id="ok-refec-t" type="tel" autocomplete="tel"></div>
+  </div>
+  <div class="field"><label for="ok-refec-m">Précisions <span class="muted">(facultatif)</span></label><textarea id="ok-refec-m" rows="3" placeholder="Régimes, budget par personne, horaire de livraison…"></textarea></div>
+  <button class="btn" type="submit">Recevoir mon devis</button>
+</form>
+<div class="ok" id="ok-refec" tabindex="-1"><strong>Merci, votre demande est partie.</strong> Devis par e-mail sous 24 h ouvrées.</div></div>
+</div></section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="logo" style="margin:0 0 12px"><b style="color:var(--on-green)">Jules</b></p>
+        <p>Groupe familial de bistrots depuis 1996. Cuisine de saison, préparée sur place, en Nord-Isère.</p>
+      </div>
+      <div>
+        <h2>Nos restaurants</h2>
+        <ul>
+          <li><a href="cafe-de-jules.html">Café de Jules, Villefontaine</a></li>
+          <li><a href="comptoir-de-jules.html">Comptoir de Jules, Saint-Quentin-Fallavier</a></li>
+          <li><a href="jules-express.html">Jules Express, Condorcet</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Traiteur</h2>
+        <ul>
+          <li><a href="plateaux-repas.html">Plateaux repas</a></li>
+          <li><a href="refectoire-digital.html">Réfectoire digital</a></li>
+          <li><a href="entreprises.html">Traiteur entreprise</a></li>
+          <li><a href="traiteur-particulier.html">Traiteur particulier</a></li>
+          <li><a href="mariages.html">Mariages</a></li>
+          <li><a href="location-salles.html">Location de salles</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Nous joindre</h2>
+        <ul>
+          <li>Café : <a href="tel:+33474961555">04 74 96 15 55</a></li>
+          <li>Comptoir : <a href="tel:+33474943553">04 74 94 35 53</a></li>
+          <li><a href="contact.html">Formulaire de contact</a></li>
+          <li><a href="commander.html">Commander en ligne</a></li>
+          <li><a href="commander.html">Mon compte</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Les Restaurants Jules · <a href="https://fr-fr.facebook.com/cafedejules/" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/lesrestaurantsjules" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/company/les-restaurants-jules/" rel="noopener">LinkedIn</a></span>
+      <span><a href="mentions-legales.html">Mentions légales &amp; CGV</a> · <a href="galerie.html">Galerie</a></span>
+    </div>
+  </div>
+</footer>
+<p class="mock-flag" aria-hidden="true">Maquette non officielle</p>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
